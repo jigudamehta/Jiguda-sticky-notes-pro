@@ -1,0 +1,4 @@
+This is a portable copy of Jiguda's Stickies.
+All notes, settings, backups and sounds are kept in the Data folder next to
+this file. Copy the whole folder to a USB drive or a cloud-synced folder and
+run JigudasStickies.exe there. Do not delete this file.
